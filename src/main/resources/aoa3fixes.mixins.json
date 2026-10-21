@@ -5,6 +5,9 @@
   "compatibilityLevel": "JAVA_8",
   "refmap": "aoa3fixes.refmap.json",
   "priority": 2000,
+  "mixins": [
+    "common.MixinFurnaceResultSlot"
+  ],
   "client": [
     "client.MixinGameRenderer"
   ],

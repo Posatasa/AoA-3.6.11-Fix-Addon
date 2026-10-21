@@ -1,10 +1,22 @@
 # AoA3 1.16.5 Fixes
 
-A small client-side patch add-on for [Advent of Ascension 3](https://github.com/Tslat/Advent-Of-Ascension) **1.16.5-3.6.11**.
+A small patch add-on for [Advent of Ascension 3](https://github.com/Tslat/Advent-Of-Ascension) **1.16.5-3.6.11**.
 
 ## What it fixes
 
 - **Skills wiped on the host in LAN worlds.** When another player disconnects from a  
-  singleplayer/LAN world, the host's skills, resources and ability keybinds are cleared, and the Advent GUI wrongly reports *"Skills have been disabled by the server owner"*.
-- **Entity attack range too long.** In Survival the range distance is about ~4.5 blocks instead of vanilla's 3.
+  singleplayer/LAN world, the host's skills, resources and ability keybinds are cleared,
+  and the Advent GUI wrongly reports *"Skills have been disabled by the server owner"*.
+- **Entity attack range too long.** In Survival the range distance is about ~4.5 blocks
+  instead of vanilla's 3.
+- **Bonus Smelt Result and Extraction XP settle a stack only once.** Taking a stack of
+  smelted items out of a furnace or blast furnace rolled the Extraction skill's
+  *Bonus Smelt Result* ability only once and awarded Extraction experience only once,
+  instead of doing both once per item as intended.
 
+## Sides
+
+The first two fixes are client-side. The third one lives in the furnace's result slot and
+therefore has to be present on the **server** as well (in singleplayer it is the same
+installation). The mod declares `side="BOTH"`, so installing it on both sides is all that
+is needed.

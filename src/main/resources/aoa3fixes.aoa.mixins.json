@@ -5,6 +5,12 @@
   "compatibilityLevel": "JAVA_8",
   "refmap": "aoa3fixes.refmap.json",
   "priority": 2000,
+  "mixins": [
+    "aoa.MixinAoAEvents",
+    "aoa.MixinBonusSmeltResult",
+    "aoa.MixinItemSmeltingEvent",
+    "aoa.MixinScalableModAbility"
+  ],
   "client": [
     "client.MixinAoAClientEventHandler"
   ],
