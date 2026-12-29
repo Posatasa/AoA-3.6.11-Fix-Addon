@@ -9,8 +9,10 @@
     "aoa.MixinAoAEvents",
     "aoa.MixinAoAMeleeMob",
     "aoa.MixinBonusSmeltResult",
+    "aoa.MixinCorallusEntity",
     "aoa.MixinItemSmeltingEvent",
     "aoa.MixinPhantomShotEntity",
+    "aoa.MixinRandomGreatblade",
     "aoa.MixinScalableModAbility",
     "aoa.MixinVisualentEntity"
   ],

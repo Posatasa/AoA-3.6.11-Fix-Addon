@@ -27,10 +27,16 @@ It contains none of AoA's code or assets; it rewrites a few instructions at clas
 
 5. Fixes the Observer (Visualent) boss never attacking: its look-randomly AI goal was
    registered ahead of the melee-attack goal and held the LOOK control flag, so the
-   attack goal could never start. The two goals' priorities are swapped back.
+   attack goal could never start. The two goals' priorities are swapped back, and the
+   target goal no longer requires the boss to be damaged before it will select a player.
 
-6. Fixes the underwater Coral Guardian (Corallus) boss abandoning attacks to try to swim
-   to the surface: the inherited land-mob SwimGoal is no longer registered for it.
+6. Fixes the underwater Coral Guardian (Corallus) boss not pursuing players: the inherited
+   land-mob SwimGoal is no longer registered, and while submerged it now steers directly
+   toward a submerged target and slows into melee range instead of swimming past.
+
+7. Fixes the Millennium Greatblade and Lunar Greatblade: their random damage roll ignored
+   the attack cooldown, so spam-clicking dealt nearly full-charge damage. The random damage
+   now scales with the swing strength like vanilla weapon damage.
 '''
 
 [[dependencies.aoa3fixes]]

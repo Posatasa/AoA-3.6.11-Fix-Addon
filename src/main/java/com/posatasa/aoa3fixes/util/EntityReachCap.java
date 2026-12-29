@@ -5,8 +5,6 @@ import net.minecraft.entity.ai.attributes.ModifiableAttributeInstance;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraftforge.common.ForgeMod;
 import net.minecraftforge.fml.ModList;
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
 
 /**
  * Shared logic for restoring vanilla's entity-interaction cap, which AoA 3.6.11 removes globally.
@@ -46,9 +44,6 @@ public final class EntityReachCap {
 	/** The constant AoA 3.6.11 pushes instead (10 blocks squared). */
 	public static final double AOA_CONSTANT = 100.0D;
 
-	private static final Logger LOGGER = LogManager.getLogger("AoA3Fixes");
-	private static boolean logged = false;
-
 	private EntityReachCap() {}
 
 	/**
@@ -76,13 +71,6 @@ public final class EntityReachCap {
 		double extraReach = Math.max(0.0D, reach.getValue() - reach.getBaseValue());
 		double entityReach = VANILLA_ENTITY_REACH + extraReach;
 		double corrected = entityReach * entityReach;
-
-		if (!logged) {
-			logged = true;
-
-			LOGGER.info("AoA3 entity reach cap corrector active (found constant {}, using {} for {} blocks).",
-					received, corrected, entityReach);
-		}
 
 		return corrected;
 	}
