@@ -7,10 +7,12 @@
   "priority": 2000,
   "mixins": [
     "aoa.MixinAoAEvents",
+    "aoa.MixinAoAMeleeMob",
     "aoa.MixinBonusSmeltResult",
     "aoa.MixinItemSmeltingEvent",
     "aoa.MixinPhantomShotEntity",
-    "aoa.MixinScalableModAbility"
+    "aoa.MixinScalableModAbility",
+    "aoa.MixinVisualentEntity"
   ],
   "client": [
     "client.MixinAoAClientEventHandler"

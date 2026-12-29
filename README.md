@@ -17,6 +17,13 @@ A small patch add-on for [Advent of Ascension 3](https://github.com/Tslat/Advent
   hit every target once for 24 damage, but the per-target check never actually recorded
   hits, so a target could take 48, or 24 followed by 48. Each entity is now hit once per
   projectile.
+- **Observer (Visualent) never attacks.** Its look-randomly AI goal was registered at
+  priority 2 ahead of the melee-attack goal at priority 3 and held the LOOK control flag,
+  so the attack goal could never start and the boss just stared at the player. The two
+  goals' priorities are swapped back (attack 2, look 3).
+- **Coral Guardian (Corallus) keeps trying to surface.** The underwater boss inherited the
+  land-mob base's vanilla `SwimGoal` at priority 1, so in mid-fight it kept swimming up
+  instead of attacking. That goal is no longer registered for Corallus.
 
 ## Sides
 
