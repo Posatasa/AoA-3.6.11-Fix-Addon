@@ -9,6 +9,7 @@
     "aoa.MixinAoAEvents",
     "aoa.MixinBonusSmeltResult",
     "aoa.MixinItemSmeltingEvent",
+    "aoa.MixinPhantomShotEntity",
     "aoa.MixinScalableModAbility"
   ],
   "client": [

@@ -13,10 +13,14 @@ A small patch add-on for [Advent of Ascension 3](https://github.com/Tslat/Advent
   smelted items out of a furnace or blast furnace rolled the Extraction skill's
   *Bonus Smelt Result* ability only once and awarded Extraction experience only once,
   instead of doing both once per item as intended.
+- **Phantom Staff hits the same target multiple times.** Its piercing shot was meant to
+  hit every target once for 24 damage, but the per-target check never actually recorded
+  hits, so a target could take 48, or 24 followed by 48. Each entity is now hit once per
+  projectile.
 
 ## Sides
 
 The first two fixes are client-side. The third one lives in the furnace's result slot and
 therefore has to be present on the **server** as well (in singleplayer it is the same
-installation). The mod declares `side="BOTH"`, so installing it on both sides is all that
-is needed.
+installation). The Phantom Staff fix is server-side logic as well. The mod declares
+`side="BOTH"`, so installing it on both sides is all that is needed.

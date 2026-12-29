@@ -21,6 +21,9 @@ It contains none of AoA's code or assets; it rewrites a few instructions at clas
 3. Fixes the Extraction skill settling a whole stack only once. Taking N smelted items out
    of a furnace or blast furnace now rolls the "Bonus Smelt Result" ability N times and
    awards Extraction experience N times, instead of once per take.
+
+4. Fixes the Phantom Staff's piercing shot damaging the same target several times. Each
+   target is now hit for 24 damage once per projectile, instead of taking 48 or 24+48.
 '''
 
 [[dependencies.aoa3fixes]]
